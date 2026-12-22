@@ -1,0 +1,65 @@
+{
+    "name": "oromia-police-college",
+    "version": "1.0.0",
+    "description": "Oromia Police College CMS and public site API (Express 5 + PostgreSQL/Prisma 7)",
+    "main": "backend/server.js",
+    "scripts": {
+        "test": "node --test --import ./tests/setup-env.mjs \"tests/*.test.js\"",
+        "start": "node backend/server.js",
+        "dev": "node --watch backend/server.js",
+        "seed:branches": "node scripts/seed-branch-pages.mjs",
+        "seed:students": "node scripts/seed-student-content.mjs",
+        "seed:institution": "node scripts/seed-institution-content.mjs",
+        "seed:publish": "node scripts/seed-institution-content.mjs --publish",
+        "seed:leadership-programs": "node scripts/seed-leadership-programs.mjs",
+        "secrets:generate": "node scripts/generate-credentials.mjs",
+        "check:no-env": "node scripts/check-no-env.mjs",
+        "prepack": "node scripts/check-no-env.mjs",
+        "lint": "eslint .",
+        "format": "prettier --write \"backend/**/*.js\" \"tests/**/*.js\" \"scripts/*.mjs\" eslint.config.js",
+        "format:check": "prettier --check \"backend/**/*.js\" \"tests/**/*.js\" \"scripts/*.mjs\" eslint.config.js"
+    },
+    "keywords": [
+        "cms",
+        "police-college",
+        "express",
+        "prisma",
+        "i18n"
+    ],
+    "author": "Oromia Police College ICT team",
+    "license": "ISC",
+    "type": "module",
+    "engines": {
+        "node": ">=22"
+    },
+    "dependencies": {
+        "@prisma/adapter-pg": "^7.10.1",
+        "@prisma/client": "^7.10.1",
+        "argon2": "^0.45.2",
+        "connect-pg-simple": "^10.0.0",
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "express-rate-limit": "^8.7.5",
+        "express-session": "^1.19.0",
+        "ffprobe-static": "^3.1.0",
+        "helmet": "^8.3.0",
+        "multer": "^2.5.0",
+        "pg": "^8.23.1",
+        "zod": "^4.6.7"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.17.0",
+        "eslint-plugin-security": "^4.2.1",
+        "prettier": "^3.10.2",
+        "prisma": "^7.10.1"
+    },
+    "overrides": {
+        "effect": "^3.22.1"
+    },
+    "allowScripts": {
+        "@prisma/engines@7.10.1": true,
+        "prisma@7.10.1": true,
+        "argon2@0.45.2": true
+    }
+}

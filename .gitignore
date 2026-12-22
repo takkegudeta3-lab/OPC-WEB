@@ -1,0 +1,33 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+npm-debug.log*
+*.log
+coverage/
+dist/
+build/
+
+uploads/
+storage/
+.DS_Store
+Thumbs.db
+
+# Database dumps never belong in version control (user password hashes,
+# session data). Keep them outside the tree or in a separate secret store.
+backups/
+database-backups/
+_to_delete/
+*.dump
+
+# Timestamped editor/agent backup copies of live source files.
+*.bak
+*.bak.*
+*.backup
+*.backup-*
+*.auth-backup
+*.before-*
+
+# Generated Prisma Client
+backend/generated/

@@ -1,0 +1,17 @@
+# The generated Prisma client is machine output.
+backend/generated/
+
+# Third-party and runtime trees.
+node_modules/
+pgtest/
+storage/
+_to_delete/
+
+# The frontend keeps its hand-written 4-space style; formatting it with
+# Prettier would churn every file without changing behaviour, so the
+# format check intentionally covers the backend and tests only.
+frontend/
+
+# Raw database artefacts.
+database-backups/
+*.dump
